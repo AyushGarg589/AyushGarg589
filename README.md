@@ -20,7 +20,7 @@
 
 ## About me
 
-I’m a **Computer Science student** who enjoys working across the software lifecycle: designing backend features, structuring data, and turning analysis into clear decisions. I care about building things that are useful, understandable, and grounded in evidence.
+I enjoy both sides of the build: creating reliable backends with **Python, Django, and MySQL**, then turning data into clear insights with **SQL and Power BI**. I’m a CSE student currently building **EduERP** and learning to design systems that scale.
 
 ```python
 class AyushGarg:

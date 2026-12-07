@@ -64,29 +64,7 @@ class AyushGarg:
 
 ## GitHub activity
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AyushGarg589&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=10B981&text_color=6B7280&include_all_commits=true" width="49%" alt="GitHub contribution statistics" />
-<img src="https://streak-stats.demolab.com?user=AyushGarg589&hide_border=true&background=00000000&ring=3B82F6&fire=F59E0B&currStreakLabel=3B82F6&sideLabels=6B7280&currStreakNum=6B7280&sideNums=6B7280&dates=9CA3AF" width="49%" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushGarg589&layout=compact&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=6B7280" alt="Most-used programming languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushGarg589&bg_color=ffffff&color=3B82F6&line=10B981&point=3B82F6&area=true&hide_border=true&area_color=10B981" width="100%" alt="GitHub contribution activity graph" />
-
-</div>
-
-## Contribution snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AyushGarg589/AyushGarg589/output/github-snake-dark.svg" />
-  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/AyushGarg589/AyushGarg589/output/github-snake.svg" width="100%" />
-</picture>
-</div>
+GitHub’s contribution calendar appears below this profile README. Browse my [repositories](https://github.com/AyushGarg589?tab=repositories) to explore project code and commit history.
 
 <div align="center">
 

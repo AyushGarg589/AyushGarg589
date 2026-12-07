@@ -9,9 +9,9 @@
 <br/>
 
 <sub>LET'S CONNECT</sub><br/>
-<a href="https://www.linkedin.com/in/garg-aayush"><strong>↗ LinkedIn</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:ayushaggarwal276@gmail.com"><strong>✉ Email</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/AyushGarg589"><strong>⌘ GitHub</strong></a>
+<a href="https://www.linkedin.com/in/garg-aayush"><img src="assets/contact-linkedin.svg" width="150" alt="Connect on LinkedIn" /></a>&nbsp;
+<a href="mailto:ayushaggarwal276@gmail.com"><img src="assets/contact-email.svg" width="150" alt="Send an email" /></a>&nbsp;
+<a href="https://github.com/AyushGarg589"><img src="assets/contact-github.svg" width="150" alt="Explore my GitHub projects" /></a>
 <br/>
 <img src="https://komarev.com/ghpvc/?username=AyushGarg589&style=flat-square&color=10B981&label=PROFILE+VIEWS" alt="Profile views" />
 

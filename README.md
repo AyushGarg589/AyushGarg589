@@ -24,12 +24,17 @@ I enjoy both sides of the build: creating reliable backends with **Python, Djang
 
 ## Engineering × analytics
 
-| Software engineering | Data analytics |
-| --- | --- |
-| Build backend features with **Python** and **Django** | Explore and prepare data with **SQL**, **Excel**, and **Power Query** |
-| Design relational schemas and work with **MySQL** | Model data and define useful **KPIs** |
-| Structure **REST APIs** and application workflows | Create interactive reports with **Power BI** and **DAX** |
-| Break problems down, test assumptions, and iterate | Turn findings into clear, decision-ready dashboards |
+### 🛠️ 01 / Software engineering
+
+> `DESIGN → BUILD → TEST → ITERATE`<br>
+> **Python · Django · REST APIs · MySQL**<br>
+> Relational models · application workflows
+
+### 📊 02 / Data analytics
+
+> `QUERY → PREPARE → VISUALIZE → EXPLAIN`<br>
+> **SQL · Excel · Power Query · Power BI · DAX**<br>
+> KPI dashboards · business insights
 
 <div align="center">
   <img src="assets/assests/skills-marquee.svg" width="100%" alt="Scrolling overview of my software engineering and analytics toolkit" />

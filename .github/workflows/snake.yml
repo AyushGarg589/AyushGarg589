@@ -14,15 +14,46 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Checkout repository without external actions
+        run: git clone --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" source
+
+      - name: Fetch contribution calendar
+        working-directory: source
+        run: |
+          curl --fail --silent --show-error --location --retry 3 \
+            "https://github.com/users/${GITHUB_REPOSITORY_OWNER}/contributions" \
+            --output contributions.html
+
+      - name: Generate light and dark snake SVGs
+        working-directory: source
+        run: python3 scripts/generate_snake.py contributions.html dist
+
+      - name: Publish SVGs to output branch
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd source
+          mkdir publish
+          cd publish
+          git init
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          if git ls-remote --exit-code origin refs/heads/output >/dev/null 2>&1; then
+            git fetch --depth=1 origin output
+            git checkout -b output FETCH_HEAD
+          else
+            git checkout --orphan output
+          fi
+
+          cp ../dist/github-snake.svg ../dist/github-snake-dark.svg .
+          git add github-snake.svg github-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Contribution snake images are unchanged."
+            exit 0
+          fi
+
+          git commit -m "Update contribution snake"
+          git push origin output

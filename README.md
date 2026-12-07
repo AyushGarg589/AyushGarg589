@@ -66,6 +66,15 @@ class AyushGarg:
 
 GitHub’s contribution calendar appears below this profile README. Browse my [repositories](https://github.com/AyushGarg589?tab=repositories) to explore project code and commit history.
 
+## Contribution snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AyushGarg589/AyushGarg589/output/github-snake-dark.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/AyushGarg589/AyushGarg589/output/github-snake.svg" width="100%" />
+</picture>
+</div>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:3B82F6&height=110&section=footer&animation=fadeIn" width="100%" alt="Footer decoration" />

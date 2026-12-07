@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:10B981&height=190&section=header&text=Ayush%20Garg&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%C2%B7%20Data%20Analytics&descSize=17&descAlignY=60" width="100%" alt="Ayush Garg — software engineering and data analytics" />
+<img src="assets/profile-header.svg" width="100%" alt="Ayush Garg — software engineer and data analytics enthusiast" />
 
 <a href="https://github.com/AyushGarg589">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=720&height=50&lines=I+build+backend+systems+that+scale;I+turn+raw+data+into+decisions;Python+%C2%B7+Django+%C2%B7+SQL+%C2%B7+Power+BI;Learning+in+public%2C+shipping+every+week" alt="Backend systems, data insights, and tools I work with" />

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="28" viewBox="0 0 32 28" role="img" aria-labelledby="title">
+  <title id="title">Profile views</title>
+  <defs>
+    <linearGradient id="eye" x1="0" x2="1">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <path d="M2 14s5-9 14-9 14 9 14 9-5 9-14 9S2 14 2 14Z" fill="none" stroke="url(#eye)" stroke-width="2"/>
+  <ellipse cx="16" cy="14" rx="4" ry="5" fill="#10B981">
+    <animate attributeName="cx" values="16;19;16;13;16" keyTimes="0;.25;.5;.75;1" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="ry" values="5;5;1;5;5" keyTimes="0;.46;.5;.54;1" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+</svg>

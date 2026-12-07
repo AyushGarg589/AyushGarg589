@@ -13,7 +13,8 @@
 <a href="mailto:ayushaggarwal276@gmail.com"><img src="assets/contact-email.svg" width="150" alt="Send an email" /></a>&nbsp;
 <a href="https://github.com/AyushGarg589"><img src="assets/contact-github.svg" width="150" alt="Explore my GitHub projects" /></a>
 <br/>
-<img src="https://komarev.com/ghpvc/?username=AyushGarg589&style=flat-square&color=10B981&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="assets/profile-views-eye.svg" width="32" alt="Animated eye" />
+<img src="https://komarev.com/ghpvc/?username=AyushGarg589&style=for-the-badge&color=10B981&label=VISITOR+%23" alt="Profile visitor number" />
 
 </div>
 

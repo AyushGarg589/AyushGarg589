@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="250" viewBox="0 0 850 250" role="img" aria-labelledby="title description">
+  <title id="title">Ayush Garg profile terminal</title>
+  <desc id="description">A terminal-style summary of Ayush's education, location, engineering and analytics toolkit, and current project.</desc>
+  <defs>
+    <linearGradient id="topline" x1="0" x2="1">
+      <stop stop-color="#3B82F6"/>
+      <stop offset=".55" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="848" height="248" rx="15" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <path d="M16 1h818a15 15 0 0 1 15 15v31H1V16A15 15 0 0 1 16 1Z" fill="#161B22"/>
+  <path d="M1 47h848" stroke="url(#topline)" stroke-width="2"/>
+  <circle cx="23" cy="24" r="5" fill="#FF5F57"/>
+  <circle cx="41" cy="24" r="5" fill="#FEBC2E"/>
+  <circle cx="59" cy="24" r="5" fill="#28C840"/>
+  <text x="425" y="29" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="14">ayush@github: ~/profile</text>
+  <text x="813" y="29" text-anchor="end" fill="#10B981" font-family="Consolas, monospace" font-size="13">● ONLINE</text>
+
+  <text x="28" y="77" font-family="Consolas, monospace" font-size="16">
+    <tspan fill="#10B981">$</tspan><tspan fill="#79C0FF"> python profile.py</tspan>
+  </text>
+  <text x="28" y="105" font-family="Consolas, monospace" font-size="16">
+    <tspan fill="#8B949E">name       </tspan><tspan fill="#F0F6FC">Ayush Garg</tspan>
+  </text>
+  <text x="28" y="133" font-family="Consolas, monospace" font-size="16">
+    <tspan fill="#8B949E">role       </tspan><tspan fill="#D2A8FF">Software Engineering × Data Analytics</tspan>
+  </text>
+  <text x="28" y="161" font-family="Consolas, monospace" font-size="16">
+    <tspan fill="#8B949E">education  </tspan><tspan fill="#F0F6FC">B.Tech CSE · Expected 2028</tspan>
+  </text>
+  <text x="28" y="189" font-family="Consolas, monospace" font-size="16">
+    <tspan fill="#8B949E">stack      </tspan><tspan fill="#79C0FF">Python · Django · REST APIs · MySQL · Power BI</tspan>
+  </text>
+  <text x="28" y="217" font-family="Consolas, monospace" font-size="16">
+    <tspan fill="#8B949E">building   </tspan><tspan fill="#F0F6FC">EduERP</tspan><tspan fill="#8B949E"> · Ghaziabad, India</tspan>
+  </text>
+  <rect x="28" y="228" width="8" height="14" rx="1" fill="#10B981">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

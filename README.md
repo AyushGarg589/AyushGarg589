@@ -20,14 +20,7 @@
 
 I enjoy both sides of the build: creating reliable backends with **Python, Django, and MySQL**, then turning data into clear insights with **SQL and Power BI**. I’m a CSE student currently building **EduERP** and learning to design systems that scale.
 
-```python
-class AyushGarg:
-    role = "Software Engineer | Data Analytics"
-    education = "B.Tech CSE · Expected 2028"
-    location = "Ghaziabad, India"
-    tools = ["Python", "Django", "REST APIs", "MySQL", "Power BI"]
-    currently = "Building EduERP and improving my system design + SQL skills"
-```
+<img src="assets/profile-terminal.svg" width="100%" alt="Terminal-style profile: software engineering and analytics, B.Tech CSE 2028, Ghaziabad, Python, Django, REST APIs, MySQL, Power BI, currently building EduERP" />
 
 ## Engineering × analytics
 

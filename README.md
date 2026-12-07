@@ -63,14 +63,20 @@ I enjoy both sides of the build: creating reliable backends with **Python, Djang
 
 ## Learning & credentials
 
-- **AI-ML Virtual Internship** · Google for Developers · *Outstanding*
-- **Python Full Stack Virtual Internship** · EduSkills / AICTE
-- **Power BI for Beginners** · Simplilearn × Microsoft
-- **Advanced SQL for Query Tuning and Performance Optimization** · LinkedIn Learning
+### 🧠 BUILD · Software & AI
+
+- **AI-ML Virtual Internship** — Google for Developers · *Outstanding*
+- **Python Full Stack Virtual Internship** — EduSkills / AICTE
+
+### 📊 ANALYZE · Data & BI
+
+- **Power BI for Beginners** — Simplilearn × Microsoft
+- **Advanced SQL for Query Tuning and Performance Optimization** — LinkedIn Learning
 
 ## GitHub activity
 
-GitHub’s contribution calendar appears below this profile README. Browse my [repositories](https://github.com/AyushGarg589?tab=repositories) to explore project code and commit history.
+> `BUILD → SHARE → IMPROVE`<br>
+> Explore my [repositories](https://github.com/AyushGarg589?tab=repositories) for project code and commit history. My contribution calendar is just below.
 
 ## Contribution snake
 

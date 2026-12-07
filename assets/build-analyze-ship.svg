@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="66" viewBox="0 0 760 66" role="img" aria-labelledby="title description">
+  <title id="title">Build, analyze, ship</title>
+  <desc id="description">An animated workflow connecting backend engineering, data analysis, and useful products.</desc>
+  <defs>
+    <linearGradient id="flow" x1="0" x2="1">
+      <stop stop-color="#3B82F6"/>
+      <stop offset=".52" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M205 40H555" fill="none" stroke="#667085" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7" opacity=".55"/>
+  <path d="M205 40H555" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-dasharray="42 308">
+    <animate attributeName="stroke-dashoffset" from="0" to="-350" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="205" cy="40" r="5" fill="#3B82F6"/>
+  <circle cx="380" cy="40" r="5" fill="#10B981"/>
+  <circle cx="555" cy="40" r="5" fill="#8B5CF6"/>
+  <circle r="4" fill="#fff">
+    <animateMotion path="M205 40H555" dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="205" y="24" text-anchor="middle" fill="#3B82F6" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">BUILD</text>
+  <text x="380" y="24" text-anchor="middle" fill="#10B981" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">ANALYZE</text>
+  <text x="555" y="24" text-anchor="middle" fill="#8B5CF6" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">SHIP</text>
+  <text x="205" y="61" text-anchor="middle" fill="#667085" font-family="Consolas, monospace" font-size="10">BACKEND</text>
+  <text x="380" y="61" text-anchor="middle" fill="#667085" font-family="Consolas, monospace" font-size="10">DATA</text>
+  <text x="555" y="61" text-anchor="middle" fill="#667085" font-family="Consolas, monospace" font-size="10">IDEAS</text>
+</svg>

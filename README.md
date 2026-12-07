@@ -2,9 +2,7 @@
 
 <img src="assets/profile-header.svg" width="100%" alt="Ayush Garg — software engineer and data analytics enthusiast" />
 
-<a href="https://github.com/AyushGarg589">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=720&height=50&lines=I+build+backend+systems+that+scale;I+turn+raw+data+into+decisions;Python+%C2%B7+Django+%C2%B7+SQL+%C2%B7+Power+BI;Learning+in+public%2C+shipping+every+week" alt="Backend systems, data insights, and tools I work with" />
-</a>
+<img src="assets/build-analyze-ship.svg" width="100%" alt="Build software, analyze data, and ship useful ideas" />
 
 <br/>
 

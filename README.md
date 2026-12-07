@@ -46,13 +46,20 @@ I enjoy both sides of the build: creating reliable backends with **Python, Djang
 
 ## Selected projects
 
-| Project | Tools | What it demonstrates |
-| --- | --- | --- |
-| [EduERP](https://github.com/AyushGarg589/EduERP-) · *In progress* | Django · MySQL | An institute management system with academic workflows and relational data modeling. |
-| [Online Bookstore Database](https://github.com/AyushGarg589/MySQL-BookStore-Project) | MySQL | Schema design and analysis with joins, subqueries, and aggregations across orders, customers, and inventory. |
-| [Blinkit Sales Dashboard](https://github.com/AyushGarg589/blinkit-sales-analysis-powerbi) | Power BI · DAX | KPI reporting to explore category and outlet performance. |
-| [Swiggy Performance Dashboard](https://github.com/AyushGarg589/swiggy-corporate-performance-dashboard) | Power BI · Data modeling | Financial, demographic, and geographic views of business performance. |
-| [US Superstore Dashboard](https://github.com/AyushGarg589/Executive-Sales-Performance-Dashboard) | Excel · Power Query | An interactive, multi-year sales dashboard with filters. |
+#### 🎓 01 · [EduERP](https://github.com/AyushGarg589/EduERP-) · *In progress*
+`Django` · `MySQL` — An institute management system with academic workflows and relational data modeling.
+
+#### 🗄️ 02 · [Online Bookstore Database](https://github.com/AyushGarg589/MySQL-BookStore-Project)
+`MySQL` — Schema design and analysis with joins, subqueries, and aggregations across orders, customers, and inventory.
+
+#### 🛒 03 · [Blinkit Sales Dashboard](https://github.com/AyushGarg589/blinkit-sales-analysis-powerbi)
+`Power BI` · `DAX` — KPI reporting to explore category and outlet performance.
+
+#### 📈 04 · [Swiggy Performance Dashboard](https://github.com/AyushGarg589/swiggy-corporate-performance-dashboard)
+`Power BI` · `Data modeling` — Financial, demographic, and geographic views of business performance.
+
+#### 🧾 05 · [US Superstore Dashboard](https://github.com/AyushGarg589/Executive-Sales-Performance-Dashboard)
+`Excel` · `Power Query` — An interactive, multi-year sales dashboard with filters.
 
 ## Learning & credentials
 

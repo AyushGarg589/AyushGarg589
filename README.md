@@ -8,10 +8,11 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/garg-aayush)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ayushaggarwal276@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/AyushGarg589)
-![Profile views](https://komarev.com/ghpvc/?username=AyushGarg589&style=flat-square&color=10B981&label=VIEWS)
+<a href="https://www.linkedin.com/in/garg-aayush"><img src="https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" /></a>
+<a href="mailto:ayushaggarwal276@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email" /></a>
+<br/>
+<a href="https://github.com/AyushGarg589"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" /></a>
+<img src="https://komarev.com/ghpvc/?username=AyushGarg589&style=for-the-badge&color=10B981&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
